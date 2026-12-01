@@ -18,7 +18,7 @@ static void exibirMenu(void);
 // Função principal
 int main() {
     Lista estoque;
-    inicializarListar(&estoque);
+    inicializarLista(&estoque);
 
     int opcao;
     do {
@@ -34,7 +34,7 @@ int main() {
                 listarProdutos(&estoque);
                 break;
             
-            case3:
+            case 3:
                 menuConsultar(&estoque);
                 break;
 
@@ -82,10 +82,10 @@ static int lerInt(const char *prompt) {
 }
 
 static float lerFloat(const char *prompt) {
-    int valor;
+    float valor;
 
     printf("%s", prompt);
-    while(scanf("%d", &valor) != 1) {
+    while(scanf("%f", &valor) != 1) {
         limparBuffer();
         printf("Entrada inválida. %s", prompt);
     }
@@ -143,7 +143,7 @@ static void menuCadastrar(Lista *lista) {
 
 static void menuConsultar(Lista *lista) {
     int id = lerInt("ID do produto: ");
-    No *no = buscarPorID(lista, id);
+    No *no = buscarPorId(lista, id);
 
     if(no == NULL) {
         printf("Produto não encontrado.\n");
@@ -159,7 +159,7 @@ static void menuConsultar(Lista *lista) {
 static void menuAtualizar(Lista *lista) {
     int id = lerInt("ID do produto a atualizar: ");
 
-    if(buscarPorID(lista, id) == NULL) {
+    if(buscarPorId(lista, id) == NULL) {
         printf("Produto não encontrado.\n");
         return;
     }

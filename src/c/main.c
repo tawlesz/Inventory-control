@@ -39,6 +39,7 @@ int main() {
                 break;
 
             case 4:
+                listarProdutos(&estoque);
                 menuAtualizar(&estoque);
                 break;
 
@@ -77,6 +78,7 @@ static int lerInt(const char *prompt) {
     }
 
     limparBuffer();
+    printf("\n");
 
     return valor;
 }

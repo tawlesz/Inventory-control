@@ -91,7 +91,7 @@ void listarProdutos(const Lista *lista) {
         printf("ID: %d\n", atual->produto.id);
         printf("Nome: %s\n", atual->produto.nome);
         printf("Quantidade: %d\n", atual->produto.quantidade);
-        printf("Preco: %.2f\n", atual->produto.preco);
+        printf("Preco: R$%.2f\n", atual->produto.preco);
         printf("-------------------------\n");
         atual = atual->prox;
     }

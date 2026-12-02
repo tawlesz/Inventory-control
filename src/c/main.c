@@ -129,7 +129,7 @@ static void menuCadastrar(Lista *lista) {
     int resultado = cadastrarProduto(lista, p);
 
     if(resultado == 1) {
-        printf("Produto cadastrado com sucesso!\n");
+        printf("\nProduto cadastrado com sucesso!\n");
     } 
     
     else if(resultado == 0) {
@@ -189,5 +189,5 @@ static void menuExcluir(Lista *lista) {
 
 static void exibirMenu(void) {
     printf("\n=== CONTROLE DE ESTOQUE ===\n");
-    printf("[1] Cadastrar Produto\t[2] Listar produtos\t[3] Consultar produto\n[4] Atualizar produto\t[5] Excluir produto\t[0] Sair");
+    printf("[1] Cadastrar Produto\t[2] Listar produtos\t[3] Consultar produto\n[4] Atualizar produto\t[5] Excluir produto\t[0] Sair\n\n");
 }
